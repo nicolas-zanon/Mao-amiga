@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>KidKinder - Kindergarten Website Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="Free HTML Templates" name="keywords" />
+    <meta content="Free HTML Templates" name="description" />
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Handlee&family=Nunito&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Flaticon Font -->
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet" />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+    <style>
+
+      .cor{
+        background-color: #00394f !important
+      }
+
+.datepicker-inline table tr td.new { display: none; }
+.datepicker-inline table tr td.old { visibility: hidden; } 
+
+    #calendar table {
+    width: 100% !important;
+    margin: 0 auto !important;
+  }
+
+    .datepicker-inline {
+        width: 100% !important;
+    }
+
+    /* Remove bordas padrão */
+    .datepicker {
+        border: none !important;
+        padding: 10px;
+    }
+
+    /* Centraliza tudo nas células */
+    .datepicker table tr td,
+    .datepicker table tr th {
+        text-align: center;
+        vertical-align: middle !important;
+    }
+
+    /* Ajusta tamanho das células */
+    .datepicker td,
+    .datepicker th {
+        width: 48px;
+        height: 48px;
+        border-radius: 10px;
+        transition: 0.2s;
+        font-size: 1.1rem;
+        justify-content: center;
+        align-items: center;
+    }
+
+    /* Hover */
+    .datepicker td.day:hover,
+    .datepicker .month:hover,
+    .datepicker .year:hover,
+    .datepicker .decade:hover,
+    .datepicker .century:hover {
+        background: #e7f1ff !important;
+        color: #0d6efd !important;
+        transform: scale(1.05);
+        cursor: pointer;
+    }
+
+    /* Dia atual */
+    .datepicker td.today {
+        background: #cfe8ff !important;
+        color: #004a8f !important;
+        border-radius: 12px;
+        font-weight: bold;
+    }
+
+    /* Selecionado */
+    .datepicker td.active,
+    .datepicker .active {
+        background: #0d6efd !important;
+        color: #fff !important;
+        border-radius: 12px !important;
+        transform: scale(1.07);
+    }
+
+    /* ----------------------------------------------------
+      CABEÇALHO DO CALENDÁRIO
+    ----------------------------------------------------- */
+
+    .datepicker .datepicker-switch {
+        font-size: 1.3rem;
+        font-weight: 600;
+        padding: 10px;
+        color: #0d6efd;
+    }
+
+    /* Setas */
+    .datepicker .prev,
+    .datepicker .next {
+        font-size: 1.5rem;
+        padding: 10px;
+        color: #0d6efd;
+        transition: 0.2s;
+    }
+
+    .datepicker .prev:hover,
+    .datepicker .next:hover {
+        transform: scale(1.2);
+        color: #084298;
+    }
+
+    /* ----------------------------------------------------
+      TABELAS DE MÊS / ANO / DÉCADA / SÉCULO
+    ----------------------------------------------------- */
+
+    .datepicker-months td span,
+    .datepicker-years td span,
+    .datepicker-decades td span,
+    .datepicker-centuries td span {
+        width: 90px;
+        height: 60px;
+        justify-content: center;
+        align-items: center;
+        border-radius: 12px;
+        margin: 5px;
+        font-size: 1.1rem;
+        transition: 0.2s;
+    }
+
+    /* Hover */
+    .datepicker-months td span:hover,
+    .datepicker-years td span:hover,
+    .datepicker-decades td span:hover,
+    .datepicker-centuries td span:hover {
+        background: #e7f1ff !important;
+        color: #0d6efd !important;
+        transform: scale(1.05);
+        cursor: pointer;
+    }
+
+    /* Selecionado */
+    .datepicker-months td span.active,
+    .datepicker-years td span.active,
+    .datepicker-decades td span.active,
+    .datepicker-centuries td span.active {
+        background: #0d6efd !important;
+        color: #fff !important;
+        font-weight: bold;
+        transform: scale(1.07);
+    }
+
+    /* ----------------------------------------------------
+      RESPONSIVIDADE
+    ----------------------------------------------------- */
+
+    @media (max-width: 480px) {
+        .datepicker td,
+        .datepicker th {
+            width: 38px;
+            height: 38px;
+            font-size: 0.9rem;
+        }
+
+        .datepicker .datepicker-switch {
+            font-size: 1.1rem;
+        }
+
+        .datepicker-months td span,
+        .datepicker-years td span,
+        .datepicker-decades td span,
+        .datepicker-centuries td span {
+            width: 70px;
+            height: 50px;
+            font-size: 1rem;
+        }
+    }
+    </style>
+    
+  </head>
+
+  <body>
+    <!-- Navbar Start -->
+    <div class="container-fluid bg-light position-relative shadow">
+      <nav
+        class="navbar navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-0 px-lg-5"
+      >
+        <a
+          href=""
+          class="navbar-brand font-weight-bold text-secondary"
+          style="font-size: 50px"
+        >
+          <img src="img/icone.jpg" alt="" width="100px">
+          <img src="img/txt(1).jpg" alt="" width="300px">
+        </a>
+        <button
+          type="button"
+          class="navbar-toggler"
+          data-toggle="collapse"
+          data-target="#navbarCollapse"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-between"
+          id="navbarCollapse"
+        >
+          <div class="navbar-nav font-weight-bold mx-auto py-0">
+            <a href="index.html" class="nav-item nav-link active">Home</a>
+            <a href="about.html" class="nav-item nav-link">Sobre</a>
+            <a href="class.html" class="nav-item nav-link">Agenda</a>
+            <a href="team.html" class="nav-item nav-link">Comunidade</a>
+            <a href="gallery.html" class="nav-item nav-link">Artigos</a>
+
+          <!--
+            <div class="nav-item dropdown">
+              <a
+                href="#"
+                class="nav-link dropdown-toggle"
+                data-toggle="dropdown"
+                >Pages</a
+              >
+          -->
+
+              <div class="dropdown-menu rounded-0 m-0">
+                <a href="blog.html" class="dropdown-item">Blog Grid</a>
+                <a href="single.html" class="dropdown-item">Blog Detail</a>
+              </div>
+            </div>
+            <a href="contact.html" class="nav-item nav-link">Contact</a>
+          </div>
+          <a href="" class="btn btn-primary px-4">Join Class</a>
+        </div>
+      </nav>
+    </div>
+    <!-- Navbar End -->
+
+    <!-- Header Start -->
+    <div class="container-fluid bg-primary mb-5">
+      <div
+        class="d-flex flex-column align-items-center justify-content-center"
+        style="min-height: 400px"
+      >
+        <h3 class="display-3 font-weight-bold text-white">Our Classes</h3>
+        <div class="d-inline-flex text-white">
+          <p class="m-0"><a class="text-white" href="">Home</a></p>
+          <p class="m-0 px-2">/</p>
+          <p class="m-0">Our Classes</p>
+        </div>
+      </div>
+    </div>
+    <!-- Header End -->
+   
+<div class="container mt-5">
+    <div class="row g-4">
+
+        <!-- CARD DO CALENDÁRIO -->
+
+        <div class="col-12 col-md-6 mx-auto mt-4">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h5 class="mb-0">Calendário Moderno</h5>
+                </div>
+                <div class="card-body">
+                    <div id="calendar"></div>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- CARD DE INFORMAÇÕES -->
+        <div class="col-md-6">
+            <div class="card shadow" id="infoCard">
+                <div class="card-header bg-dark text-white">
+                    <h5 class="mb-0">Informações do Dia</h5>
+                </div>
+                <div class="card-body">
+                    <p class="text-muted">Clique em uma data no calendário.</p>
+                    <hr><hr>
+                    <div id="infoContent"></div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!--
+    
+    <div class="col-12 col-md-6 mb-4">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">08:30 – Reunião</h5>
+          <p class="card-text">Discussão de metas da semana</p>
+          <div>
+          <label class="btn btn-primary" for="btn-check">Single toggle</label>
+          </div>
+        </div>
+      </div>
+    </div>
+   
+        <div class="col-12 col-md-6 mb-4">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">08:30 – Reunião</h5>
+          <p class="card-text">Discussão de metas da semana</p>
+          <a href="#" class="btn btn-sm btn-primary">Editar</a>
+        </div>
+      </div>
+    </div>
+    
+        <div class="col-12 col-md-6 mb-4">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title">08:30 – Reunião</h5>
+          <p class="card-text">Discussão de metas da semana</p>
+          <a href="#" class="btn btn-sm btn-primary">Editar</a>
+        </div>
+      </div>
+    </div> 
+
+  </div>
+</div>
+-->
+
+
+    <!-- Footer Start -->
+    <div
+      class="cor container-fluid bg-secondary text-white mt-5 py-5 px-sm-3 px-md-5 cor" 
+    >
+      <div class="row pt-5 ">
+        <div class="col-lg-3 col-md-6 mb-5">
+          <a
+            href=""
+            class="navbar-brand font-weight-bold text-primary m-0 mb-4 p-0"
+            style="font-size: 40px; line-height: 40px"
+          >
+            <img src="img/icone.jpg" width="90px"> 
+            <span class="text-white">Mão amiga</span>
+          </a>
+          <p>
+            Labore dolor amet ipsum ea, erat sit ipsum duo eos. Volup amet ea
+            dolor et magna dolor, elitr rebum duo est sed diam elitr. Stet elitr
+            stet diam duo eos rebum ipsum diam ipsum elitr.
+          </p>
+          
+        </div>
+        <div class="col-lg-3 col-md-6 mb-5">
+          <h3 class="text-primary mb-4">Nossas informações</h3>
+          <div class="d-flex">
+            <h4 class="fa fa-envelope text-primary"></h4>
+            <div class="pl-3">
+              <h5 class="text-white">Email</h5>
+              <p>info@example.com</p>
+            </div>
+          </div>
+          <div class="d-flex">
+            <h4 class="fa fa-phone-alt text-primary"></h4>
+            <div class="pl-3">
+              <h5 class="text-white">Phone</h5>
+              <p>+012 345 67890</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-5">
+          <h3 class="text-primary mb-4">Links Rapidos</h3>
+          <div class="d-flex flex-column justify-content-start">
+            <a class="text-white mb-2" href="#"
+              ><i class="fa fa-angle-right mr-2"></i>Home</a
+            >
+            <a class="text-white mb-2" href="#"
+              ><i class="fa fa-angle-right mr-2"></i>Sobre</a
+            >
+            <a class="text-white mb-2" href="#"
+              ><i class="fa fa-angle-right mr-2"></i>Agenda</a
+            >
+            <a class="text-white mb-2" href="#"
+              ><i class="fa fa-angle-right mr-2"></i>Comunidade</a
+            >
+            <a class="text-white mb-2" href="#"
+              ><i class="fa fa-angle-right mr-2"></i>Artigos</a
+            >
+            <a class="text-white" href="#"
+              ><i class="fa fa-angle-right mr-2"></i>Contate-nós</a
+            >
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-5">
+          <h3 class="text-primary mb-4">Criar ou entrar em uma conta</h3>
+            <div>
+              <button
+                class="btn btn-primary btn-block border-0 py-3"
+                type="submit"
+              >
+                Submit Now
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div
+        class="container-fluid pt-5"
+        style="border-top: 1px solid rgba(23, 162, 184, 0.2) ;"
+      >
+        <p class="m-0 text-center text-white">
+          &copy;
+          <a class="text-primary font-weight-bold" href="#">Mão Amiga</a>.
+          All Rights Reserved.
+
+          <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+          Designed by
+          <a class="text-primary font-weight-bold" href="https://htmlcodex.com"
+            >HTML Codex</a
+          >
+          <br />Distributed By:
+          <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
+        </p>
+      </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary p-3 back-to-top"
+      ><i class="fa fa-angle-double-up"></i
+    ></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/js/bootstrap-datepicker.min.js"></script>
+
+    <!-- Contact Javascript File -->
+    <script src="mail/jqBootstrapValidation.min.js"></script>
+    <script src="mail/contact.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-datepicker/1.9.0/locales/bootstrap-datepicker.pt-BR.min.js"></script>
+
+    <script>
+      
+      $('#calendar').datepicker({
+          format: 'dd/mm/yyyy',
+          todayHighlight: true,
+          language: 'pt-BR',
+          templates: {
+              leftArrow: '&laquo;',
+              rightArrow: '&raquo;'
+          }
+      }).on('changeDate', function(e) {
+
+          const data = e.format();
+          console.log("Dia clicado:", data);
+
+          // Atualiza UI imediatamente
+          $('#infoContent').html(`
+              <h5 class="text-primary">${data}</h5>
+              <p>Carregando informações...</p>
+          `);
+
+          // 🔥 EXEMPLO DE CHAMADA PARA BACKEND (AJAX)
+          fetch(`/api/eventos?data=${data}`)
+              .then(res => res.json())
+              .then(info => {
+
+                  if (!info || info.length === 0) {
+                      $('#infoContent').html(`
+                          <h5 class="text-primary">${data}</h5>
+                          <p class="text-muted">Nenhum evento registrado.</p>
+                      `);
+                      return;
+                  }
+
+                  let html = `<h5 class="text-primary">${data}</h5>`;
+                  html += "<ul class='list-group'>";
+
+                  info.forEach(ev => {
+                      html += `
+                          <li class='list-group-item'>
+                              <strong>${ev.titulo}</strong><br>
+                              <small>${ev.desc}</small>
+                          </li>
+                      `;
+                  });
+
+                  html += "</ul>";
+
+                  $('#infoContent').html(html);
+              })
+              .catch(() => {
+                  $('#infoContent').html(`
+                      <h5 class="text-primary">${data}</h5>
+                      <p class="text-danger">Erro ao carregar dados.</p>
+                  `);
+              });
+
+      });
+    </script>
+  
+
+  </body>
+</html>

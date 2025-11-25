@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>KidKinder - Kindergarten Website Template</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta content="Free HTML Templates" name="keywords" />
+    <meta content="Free HTML Templates" name="description" />
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon" />
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Handlee&family=Nunito&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- Flaticon Font -->
+    <link href="lib/flaticon/font/flaticon.css" rel="stylesheet" />
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
+    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/style.css" rel="stylesheet" />
+  <style>
+/* Estilos Gerais */
+.registration-container { width: 100%; background: #fff; padding: 40px; border-radius: 12px; box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); }
+h1 { text-align: center; color: #333; margin-bottom: 5px; }
+header p { text-align: center; color: #666; margin-bottom: 30px; font-size: 0.95em; }
+
+/* Campos de Input */
+.input-group { margin-bottom: 20px; border: none; padding: 0; }
+label { display: block; margin-bottom: 6px; font-weight: 600; color: #444; font-size: 0.9em; }
+input[type="text"], input[type="email"], input[type="password"], input[type="tel"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+input:focus { border-color: #007bff; box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2); outline: none; }
+small { display: block; margin-top: 4px; color: #888; font-size: 0.8em; }
+.validation-message { font-size: 0.8em; margin-top: 5px; }
+
+/* Validação de Senha (UX) */
+.strength-meter { height: 5px; background: #eee; border-radius: 5px; margin-top: 5px; overflow: hidden; }
+.strength-meter::before { content: ''; display: block; height: 100%; width: 0; transition: width 0.3s ease-in-out; }
+.strength-weak::before { background-color: #dc3545; width: 33%; }
+.strength-medium::before { background-color: #ffc107; width: 66%; }
+.strength-strong::before { background-color: #28a745; width: 100%; }
+
+/* Checkbox e Botão */
+.checkbox-group { display: flex; align-items: flex-start; margin-bottom: 25px; }
+.checkbox-group label { margin-left: 10px; font-weight: normal; font-size: 0.9em; color: #666; }
+.checkbox-group a { color: #007bff; text-decoration: none; }
+button { background-color: #007bff; color: white; padding: 12px 20px; border: none; border-radius: 6px; cursor: pointer; width: 100%; font-size: 1.1em; font-weight: 600; transition: background-color 0.3s; }
+button:hover { background-color: #0056b3; }
+.footer-link { text-align: center; margin-top: 20px; font-size: 0.9em; }
+.footer-link a { color: #007bff; text-decoration: none; font-weight: 600; }
+</style>
+  </head>
+
+  <body>
+    <!-- Navbar Start -->
+    <div class="container-fluid bg-light position-relative shadow">
+      <nav
+        class="navbar navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-0 px-lg-5"
+      >
+        <a
+          href=""
+          class="navbar-brand font-weight-bold text-secondary"
+          style="font-size: 50px"
+        >
+          <img src="img/icone.jpg" alt="" width="100px">
+          <img src="img/txt(1).jpg" alt="" width="300px">
+        </a>
+        <button
+          type="button"
+          class="navbar-toggler"
+          data-toggle="collapse"
+          data-target="#navbarCollapse"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div
+          class="collapse navbar-collapse justify-content-between"
+          id="navbarCollapse"
+        >
+          <div class="navbar-nav font-weight-bold mx-auto py-0">
+            <a href="index.html" class="nav-item nav-link active">Home</a>
+            <a href="about.html" class="nav-item nav-link">Sobre</a>
+            <a href="class.html" class="nav-item nav-link">Agenda</a>
+            <a href="team.html" class="nav-item nav-link">Comunidade</a>
+            <a href="gallery.html" class="nav-item nav-link">Artigos</a>
+
+          <!--
+            <div class="nav-item dropdown">
+              <a
+                href="#"
+                class="nav-link dropdown-toggle"
+                data-toggle="dropdown"
+                >Pages</a
+              >
+          -->
+
+              <div class="dropdown-menu rounded-0 m-0">
+                <a href="blog.html" class="dropdown-item">Blog Grid</a>
+                <a href="single.html" class="dropdown-item">Blog Detail</a>
+              </div>
+            </div>
+            <a href="contact.html" class="nav-item nav-link">Contact</a>
+          </div>
+          <a href="" class="btn btn-primary px-4">Join Class</a>
+        </div>
+      </nav>
+    </div>
+    <!-- Navbar End -->
+
+    <!-- Header Start -->
+    <div class="container-fluid bg-primary mb-5">
+      <div
+        class="d-flex flex-column align-items-center justify-content-center"
+        style="min-height: 400px"
+      >
+        <h3 class="display-3 font-weight-bold text-white">Contact Us</h3>
+        <div class="d-inline-flex text-white">
+          <p class="m-0"><a class="text-white" href="">Home</a></p>
+          <p class="m-0 px-2">/</p>
+          <p class="m-0">Contact Us</p>
+        </div>
+      </div>
+    </div>
+    <!-- Header End -->
+  <div class="container-fluid pt-5">
+    <div class="container">
+      <div class="registration-container">
+        <header>
+            <h1>Criar Conta</h1>
+            <p>Preencha os dados abaixo para acessar todos os recursos.</p>
+        </header>
+
+        <form id="registrationForm" method="POST" action="/api/register">
+            
+            <fieldset class="input-group">
+                <label for="fullName">Nome Completo</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Seu nome completo" required 
+                      minlength="3" aria-describedby="nameHelp">
+                <small id="nameHelp">O nome que aparecerá no seu perfil.</small>
+            </fieldset>
+
+            <fieldset class="input-group">
+                <label for="username">Nome de Usuário</label>
+                <input type="text" id="username" name="username" placeholder="Mín. 3 caracteres, letras e números" 
+                      required pattern="[a-zA-Z0-9_]{3,}" title="Apenas letras, números e underline. Mínimo de 3." 
+                      aria-describedby="usernameHelp">
+                <small id="usernameHelp">Será seu login exclusivo.</small>
+            </fieldset>
+            
+            <fieldset class="input-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="ex: usuario@dominio.com" required>
+            </fieldset>
+            
+            <fieldset class="input-group">
+                <label for="phone">Telefone (Opcional)</label>
+                <input type="tel" id="phone" name="phone" placeholder="(99) 99999-9999" pattern="\([0-9]{2}\) [0-9]{4,5}-[0-9]{4}">
+            </fieldset>
+            
+            <fieldset class="input-group">
+                <label for="password">Senha</label>
+                <input type="password" id="password" name="password" placeholder="Mín. 8 caracteres" required 
+                      minlength="8" aria-describedby="passwordHelp">
+                <div id="passwordStrength" class="strength-meter"></div>
+                <small id="passwordHelp">Use maiúsculas, minúsculas, números e símbolos para uma senha forte.</small>
+            </fieldset>
+            
+            <fieldset class="input-group">
+                <label for="confirmPassword">Confirmar Senha</label>
+                <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Repita a senha" required>
+                <p id="passwordMatchMessage" class="validation-message"></p>
+            </fieldset>
+            
+          <!--
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">Eu li e concordo com os <a href="/terms" target="_blank">Termos de Serviço</a> e <a href="/privacy" target="_blank">Política de Privacidade</a>.</label>
+            </div> 
+          -->
+
+            <button type="submit" id="submitButton">Cadastrar</button>
+            
+            <div class="footer-link">
+                Já tem uma conta? <a href="/login">Faça login aqui.</a>
+            </div>
+            
+        </form>
+      </div>
+    </div>
+    </div>
+    <!-- Footer Start -->
+    <!-- Footer Start -->
+    <div
+      class="container-fluid bg-secondary text-white mt-5 py-5 px-sm-3 px-md-5"
+    >
+      <div class="row pt-5">
+        <div class="col-lg-3 col-md-6 mb-5">
+          <a
+            href=""
+            class="navbar-brand font-weight-bold text-primary m-0 mb-4 p-0"
+            style="font-size: 40px; line-height: 40px"
+          >
+            <img src="img/icone.jpg" width="90px"> 
+            <span class="text-white">Mão amiga</span>
+          </a>
+          <p>
+            Labore dolor amet ipsum ea, erat sit ipsum duo eos. Volup amet ea
+            dolor et magna dolor, elitr rebum duo est sed diam elitr. Stet elitr
+            stet diam duo eos rebum ipsum diam ipsum elitr.
+          </p>
+          
+        </div>
+        <div class="col-lg-3 col-md-6 mb-5">
+          <h3 class="text-primary mb-4">Nossas informações</h3>
+          <div class="d-flex">
+            <h4 class="fa fa-envelope text-primary"></h4>
+            <div class="pl-3">
+              <h5 class="text-white">Email</h5>
+              <p>info@example.com</p>
+            </div>
+          </div>
+          <div class="d-flex">
+            <h4 class="fa fa-phone-alt text-primary"></h4>
+            <div class="pl-3">
+              <h5 class="text-white">Phone</h5>
+              <p>+012 345 67890</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-5">
+          <h3 class="text-primary mb-4">Links Rapidos</h3>
+          <div class="d-flex flex-column justify-content-start">
+            <a class="text-white mb-2" href="#"
+              ><i class="fa fa-angle-right mr-2"></i>Home</a
+            >
+            <a class="text-white mb-2" href="#"
+              ><i class="fa fa-angle-right mr-2"></i>Sobre</a
+            >
+            <a class="text-white mb-2" href="#"
+              ><i class="fa fa-angle-right mr-2"></i>Agenda</a
+            >
+            <a class="text-white mb-2" href="#"
+              ><i class="fa fa-angle-right mr-2"></i>Comunidade</a
+            >
+            <a class="text-white mb-2" href="#"
+              ><i class="fa fa-angle-right mr-2"></i>Artigos</a
+            >
+            <a class="text-white" href="#"
+              ><i class="fa fa-angle-right mr-2"></i>Contate-nós</a
+            >
+          </div>
+        </div>
+        <div class="col-lg-3 col-md-6 mb-5">
+          <h3 class="text-primary mb-4">Criar ou entrar em uma conta</h3>
+            <div>
+              <button
+                class="btn btn-primary btn-block border-0 py-3"
+                type="submit"
+              >
+                Submit Now
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+      <div
+        class="container-fluid pt-5"
+        style="border-top: 1px solid rgba(23, 162, 184, 0.2) ;"
+      >
+        <p class="m-0 text-center text-white">
+          &copy;
+          <a class="text-primary font-weight-bold" href="#">Mão Amiga</a>.
+          All Rights Reserved.
+
+          <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
+          Designed by
+          <a class="text-primary font-weight-bold" href="https://htmlcodex.com"
+            >HTML Codex</a
+          >
+          <br />Distributed By:
+          <a href="https://themewagon.com" target="_blank">ThemeWagon</a>
+        </p>
+      </div>
+    </div>
+    <!-- Footer End -->
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-primary p-3 back-to-top"
+      ><i class="fa fa-angle-double-up"></i
+    ></a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/isotope/isotope.pkgd.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+
+    <!-- Contact Javascript File -->
+    <script src="mail/jqBootstrapValidation.min.js"></script>
+    <script src="mail/contact.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        const form = document.getElementById('registrationForm');
+        const passwordField = document.getElementById('password');
+        const confirmPasswordField = document.getElementById('confirmPassword');
+        const phoneField = document.getElementById('phone');
+        const passwordMatchMessage = document.getElementById('passwordMatchMessage');
+        const passwordStrengthMeter = document.getElementById('passwordStrength');
+
+        // --- 1. Validação de Senha em Tempo Real ---
+        const checkPasswordMatch = () => {
+            const senhaValue = passwordField.value;
+            const confirmValue = confirmPasswordField.value;
+
+            confirmPasswordField.classList.remove('match', 'no-match');
+            passwordMatchMessage.textContent = '';
+            
+            if (confirmValue.length === 0) {
+                return false;
+            }
+
+            if (senhaValue === confirmValue) {
+                passwordMatchMessage.textContent = 'As senhas coincidem! 👍';
+                passwordMatchMessage.style.color = '#28a745';
+                return true;
+            } else {
+                passwordMatchMessage.textContent = 'As senhas não coincidem. ❌';
+                passwordMatchMessage.style.color = '#dc3545';
+                return false;
+            }
+        };
+
+        confirmPasswordField.addEventListener('input', checkPasswordMatch);
+        passwordField.addEventListener('input', checkPasswordMatch);
+
+
+        // --- 2. Indicador de Força da Senha ---
+        const checkPasswordStrength = (password) => {
+            let strength = 0;
+            if (password.length > 7) strength += 1;
+            if (password.match(/[a-z]/) && password.match(/[A-Z]/)) strength += 1;
+            if (password.match(/\d/)) strength += 1;
+            if (password.match(/[^a-zA-Z\d\s:]/)) strength += 1;
+            
+            passwordStrengthMeter.className = 'strength-meter';
+
+            if (strength <= 1) {
+                passwordStrengthMeter.classList.add('strength-weak');
+            } else if (strength === 2) {
+                passwordStrengthMeter.classList.add('strength-medium');
+            } else if (strength >= 3) {
+                passwordStrengthMeter.classList.add('strength-strong');
+            }
+        };
+
+        passwordField.addEventListener('input', (e) => {
+            checkPasswordStrength(e.target.value);
+        });
+
+
+        // --- 3. Máscara de Telefone (UX) ---
+        const maskPhone = (e) => {
+            let value = e.target.value.replace(/\D/g, ""); // Remove tudo que não é dígito
+            let formattedValue = '';
+            
+            if (value.length > 0) {
+                formattedValue += '(' + value.substring(0, 2);
+            }
+            if (value.length > 2) {
+                formattedValue += ') ' + value.substring(2, 7);
+            }
+            if (value.length > 7) {
+                formattedValue += '-' + value.substring(7, 11);
+            }
+            
+            e.target.value = formattedValue;
+        };
+
+        phoneField.addEventListener('input', maskPhone);
+
+        // --- 4. Validação Final no Envio ---
+        form.addEventListener('submit', function (event) {
+            if (!checkPasswordMatch()) {
+                event.preventDefault(); 
+                alert('Atenção: As senhas não coincidem. Por favor, corrija.');
+                confirmPasswordField.focus();
+                return;
+            }
+            
+            const termsCheckbox = document.getElementById('terms');
+            if (!termsCheckbox.checked) {
+                event.preventDefault();
+                alert('Você deve concordar com os Termos de Serviço e a Política de Privacidade.');
+                termsCheckbox.focus();
+                return;
+            }
+
+            // Se tudo estiver OK, o formulário é enviado.
+        });
+    });
+</script>
+  </body>
+</html>
